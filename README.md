@@ -1,8 +1,6 @@
 ### Hi there 👋
 <h3>A junior developer in China</h3>
 
-[![Phi's GitHub stats](https://github-readme-stats.vercel.app/api?username=jdzj)](https://funsi.com)
-
 Good luck！
 
 <!--
